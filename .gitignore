@@ -1,5 +1,9 @@
-venv/
 .env
-__pycache__/
-*.db
+.app_secret
+.first_admin_password.txt
+scholarship.db
 uploads/
+__pycache__/
+*.bak
+.venv/
+venv/
